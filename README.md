@@ -1,5 +1,7 @@
 # zh-hant-localization — Traditional Chinese game localization patch skill
 
+> A combined edition that covers all 13 languages, with any of them as the source or the target, is at [game-localization-skill](https://github.com/higesho/game-localization-skill). Overview of all editions: https://higesho.github.io/ja/skills/
+
 A guide for building Traditional Chinese (繁體中文) translation patches for English PC games, written as a Claude skill (`SKILL.md` plus reference files). It targets Taiwan (zh-TW) first and notes where Hong Kong (zh-HK) differs.
 
 It is derived from [jp-localization-skill](https://github.com/higesho/jp-localization-skill), which collects the techniques, decisions and pitfalls from localizing about 100 English PC games into Japanese, from DOS/DOSBox titles to native Windows games and newer engines (Unity, Unreal, Infinity Engine EE, Electron and others). Japanese and Chinese share the hard engineering problems (double-byte encodings, thousands of glyphs, no spaces between words), so the engine-level parts (finding text, injection, glyph supply, test harnesses, release checks) carry over almost unchanged. The language-specific parts have been rewritten for Traditional Chinese: Big5/CP950 trail-byte collisions and custom double-byte codes, free Traditional Chinese fonts and glyph standards, 避頭尾 line breaking, Taiwanese punctuation, Taiwan vs mainland vocabulary, register and per-character speech style, measure words in runtime-assembled text.
